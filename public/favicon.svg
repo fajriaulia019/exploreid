@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="flagGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  <!-- Map Pin / Globe Emblem -->
+  <path d="M256,80 C156,80 80,156 80,256 C80,336 180,440 240,490 C250,498 262,498 272,490 C332,440 432,336 432,256 C432,156 356,80 256,80 Z" fill="url(#flagGrad)" opacity="0.15" />
+  <!-- Stylized Compass / E shape -->
+  <path d="M256,120 C180.8,120 120,180.8 120,256 C120,331.2 180.8,392 256,392 C331.2,392 392,331.2 392,256 C392,180.8 331.2,120 256,120 Z M256,352 C203,352 160,309 160,256 C160,203 203,160 256,160 C309,160 352,203 352,256 C352,309 309,352 256,352 Z" fill="#ffffff" />
+  <!-- Compass Needle (glowing teal) -->
+  <path d="M256,200 L280,256 L256,312 L232,256 Z" fill="#2dd4bf" />
+  <circle cx="256" cy="256" r="10" fill="#ffffff" />
+</svg>
