@@ -17,9 +17,8 @@
                 <table class="w-full text-sm text-left">
                     <thead class="bg-gray-50 text-gray-500 uppercase text-xs tracking-wider">
                         <tr>
-                            <th class="px-6 py-4 font-semibold w-16">#</th>
+                            <th class="px-6 py-4 font-semibold w-16">No</th>
                             <th class="px-6 py-4 font-semibold">Nama Provinsi</th>
-                            <th class="px-6 py-4 font-semibold">Slug</th>
                             <th class="px-6 py-4 font-semibold text-right">Aksi</th>
                         </tr>
                     </thead>
@@ -28,8 +27,6 @@
                             <tr class="hover:bg-gray-50/60 transition-colors">
                                 <td class="px-6 py-4 text-gray-400 font-medium">{{ $provinces->firstItem() + $index }}</td>
                                 <td class="px-6 py-4 font-semibold text-gray-900">{{ $province->name }}</td>
-                                <td class="px-6 py-4 text-gray-500"><code
-                                        class="bg-gray-100 px-2 py-0.5 rounded text-xs">{{ $province->slug }}</code></td>
                                 <td class="px-6 py-4 text-right">
                                     <div class="flex items-center justify-end gap-2">
                                         <a href="{{ route('admin.provinces.edit', $province) }}"

@@ -14,11 +14,6 @@
         <!-- Content -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center md:text-left">
             <div class="max-w-2xl space-y-6">
-                <span
-                    class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-teal-500/20 text-teal-300 border border-teal-500/30 backdrop-blur-sm">
-                    <span class="w-1.5 h-1.5 rounded-full bg-teal-400 animate-pulse"></span>
-                    Wonderful Indonesia
-                </span>
                 <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">
                     Jelajahi Destinasi Wisata Terbaik di <span
                         class="bg-gradient-to-r from-teal-400 to-emerald-400 bg-clip-text text-transparent">Indonesia</span>

@@ -17,7 +17,7 @@
                 <table class="w-full text-sm text-left">
                     <thead class="bg-gray-50 text-gray-500 uppercase text-xs tracking-wider">
                         <tr>
-                            <th class="px-6 py-4 font-semibold w-16">#</th>
+                            <th class="px-6 py-4 font-semibold w-16">No</th>
                             <th class="px-6 py-4 font-semibold">Gambar</th>
                             <th class="px-6 py-4 font-semibold">Nama Destinasi</th>
                             <th class="px-6 py-4 font-semibold">Kategori</th>
