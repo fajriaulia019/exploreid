@@ -1,66 +1,157 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🗺️ ExploreID - Portal Destinasi Wisata Indonesia
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+ExploreID adalah aplikasi web portal pariwisata yang dirancang untuk memperkenalkan dan mempromosikan keindahan berbagai destinasi wisata di Indonesia. Pengguna dapat mencari, menyaring berdasarkan kategori dan provinsi, serta melihat detail informasi destinasi wisata lengkap dengan harga tiket, jam buka, dan peta lokasi. Aplikasi ini juga dilengkapi dengan panel administrasi untuk mengelola konten destinasi secara dinamis.
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 📸 Screenshots
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Ganti gambar di bawah ini dengan screenshot aplikasi Anda di folder `/public/screenshots/`:
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 🏠 Beranda (Home Page)
 
-## Learning Laravel
+![Beranda](public/screenshots/home.png)
+_Tampilan utama ExploreID yang menyajikan rekomendasi wisata terbaik di Indonesia._
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### 🔍 Katalog & Filter Destinasi
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+![Katalog](public/screenshots/destinations.png)
+_Pencarian interaktif dengan filter berdasarkan Provinsi dan Kategori Wisata._
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### 🔒 Admin Dashboard
 
-## Laravel Sponsors
+![Login Admin](public/screenshots/dashboard_admin.png)
+_Halaman dashboard admin untuk mengelola data destinasi pariwisata._
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+---
 
-### Premium Partners
+## ✨ Fitur Utama
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+### 🌐 Sisi Pengguna (Frontend)
 
-## Contributing
+- **Pencarian Destinasi**: Cari tempat wisata impian berdasarkan nama atau lokasi.
+- **Penyaringan Pintar**: Saring artikel wisata berdasarkan **Kategori** (Pantai, Gunung, Sejarah, Religi, dll.) dan **Provinsi**.
+- **Detail Destinasi**: Halaman komprehensif menampilkan deskripsi, harga tiket masuk, jam operasional, foto pendukung, serta tautan navigasi langsung ke Google Maps.
+- **Halaman Tambahan**: Halaman Tentang Kami (_About_) dan Kontak (_Contact_).
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 🛠️ Sisi Admin (Dashboard)
 
-## Code of Conduct
+- **CRUD Tempat Wisata**: Kelola info destinasi lengkap dengan unggah foto dan koordinat maps.
+- **CRUD Kategori & Provinsi**: Fleksibilitas untuk menambah wilayah administrasi pariwisata baru.
+- **Manajemen Profil**: Halaman untuk merubah nama admin, email, dan memperbarui kata sandi.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## 💻 Tech Stack
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Aplikasi ini dibangun menggunakan teknologi modern berikut:
 
-## License
+- **Framework**: [Laravel 11.x](https://laravel.com)
+- **Frontend / Styling**: [Tailwind CSS](https://tailwindcss.com) & [Alpine.js](https://alpinejs.dev)
+- **Autentikasi**: Laravel Breeze
+- **Database**: MySQL
+- **Assets Bundler**: Vite
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## ⚙️ Persyaratan Sistem
+
+Pastikan perangkat Anda sudah terinstal:
+
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- MySQL Server
+
+---
+
+## 🚀 Jalur Instalasi & Setup
+
+Ikuti langkah-langkah berikut untuk menjalankan project di komputer lokal Anda:
+
+### 1. Clone Repository
+
+```bash
+git clone https://github.com/username/exploreid.git
+cd exploreid
+```
+
+### 2. Instalasi Dependensi PHP & JavaScript
+
+```bash
+# Install PHP dependencies
+composer install
+
+# Install JS dependencies
+npm install
+```
+
+### 3. Konfigurasi Environment (`.env`)
+
+Salin file `.env.example` menjadi `.env` lalu sesuaikan konfigurasi database Anda.
+
+```bash
+cp .env.example .env
+```
+
+Sesuaikan bagian ini di file `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=nama_database_anda
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+_Catatan: Pastikan Anda telah membuat database kosong di MySQL dengan nama yang sesuai._
+
+### 4. Generate Application Key
+
+```bash
+php artisan key:generate
+```
+
+### 5. Jalankan Migrasi dan Database Seeding
+
+Jalankan perintah ini untuk membuat struktur tabel dan mengisi data instan awal (Provinsi, Kategori, Destinasi Populer, dan User Admin):
+
+```bash
+php artisan migrate --seed
+```
+
+### 6. Hubungkan Storage Link
+
+Penting agar gambar destinasi yang disisipkan oleh admin dapat diakses di sisi publik:
+
+```bash
+php artisan storage:link
+```
+
+### 7. Menjalankan Server Lokal
+
+Jalankan server Laravel dan compiler aset JavaScript/CSS secara bersamaan di terminal terpisah:
+
+**Terminal 1 (Laravel Server):**
+
+```bash
+php artisan serve
+```
+
+**Terminal 2 (Vite Server):**
+
+```bash
+npm run dev
+```
+
+Buka browser Anda dan akses aplikasi di: `http://127.0.0.1:8000`
+
+---
+
+## 🔑 Akun Login Default Admin
+
+Setelah melakukan seeding, Anda dapat masuk ke dashboard admin melalui link `http://127.0.0.1:8000/login` dengan akun default berikut:
+
+- **Username / Email**: `admin@exploreid.id`
+- **Kata Sandi**: `admin123`
